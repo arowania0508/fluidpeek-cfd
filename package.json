@@ -1,0 +1,14 @@
+{
+  "name": "fluidpeek-cfd",
+  "version": "0.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "exports": "./index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "three": "0.164.1"
+  }
+}

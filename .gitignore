@@ -1,0 +1,8 @@
+/node_modules/
+/coverage/
+/dist/
+/results/
+*.bin
+*.log
+.env
+.env.*
